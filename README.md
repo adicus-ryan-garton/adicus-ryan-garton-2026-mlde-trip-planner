@@ -1,12 +1,14 @@
 # Band Tour Planner v1.0
 
+_Updated 2026.11.29_
+
 Band Tour Planner is designed to assist touring musicians and crews with long-distance travel planning. 
 The application calculates routes, estimates travel times, schedules recommended breaks, and provides 
 turn-by-turn directions divided into manageable driving sections.
 
 Version 1.0 focuses on routing, maps, directions, and break planning.
 
-Created by Adicus Garton (with a little bitta lotta help by MS Copilot)
+Created by Adicus Ryan Garton (with a little bitta lotta help by MS Copilot)
 
 ---
 
@@ -81,13 +83,15 @@ Streamlit will automatically launch the application in your default web browser.
 
 ---
 
-# Application Pages
+# Pages, Screenshots & Demonstrations
 
 ## Home
 
 The Home page introduces the project and provides a brief overview of its purpose and capabilities.
 
 ## Trip Planner
+
+![Trip Planner Demo](assets/trip-planner-1.0-demo.gif)
 
 The Trip Planner page allows users to:
 
@@ -98,6 +102,8 @@ The Trip Planner page allows users to:
 - See an interactive map of the total route
 
 ## Directions
+
+![Directions Demo](assets/directions-1.0-demo.gif)
 
 The Directions page displays:
 
