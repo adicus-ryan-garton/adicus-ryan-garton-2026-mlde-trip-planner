@@ -8,7 +8,7 @@ turn-by-turn directions divided into manageable driving sections.
 
 Version 1.0 focuses on routing, maps, directions, and break planning.
 
-Created by Adicus Ryan Garton (with a little bitta lotta help by MS Copilot)
+Created by Adicus Ryan Garton (with a little bitta lotta bitta help by MS Copilot)
 
 ---
 
