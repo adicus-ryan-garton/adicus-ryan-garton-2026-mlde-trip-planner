@@ -1,6 +1,8 @@
 # Band Tour Planner v1.0
 
-Band Tour Planner is designed to assist touring musicians and crews with long-distance travel planning. The application calculates routes, estimates travel times, schedules recommended breaks, and provides turn-by-turn directions divided into manageable driving sections.
+Band Tour Planner is designed to assist touring musicians and crews with long-distance travel planning. 
+The application calculates routes, estimates travel times, schedules recommended breaks, and provides 
+turn-by-turn directions divided into manageable driving sections.
 
 Version 1.0 focuses on routing, maps, directions, and break planning.
 
@@ -17,44 +19,7 @@ Created by Adicus Garton (with a little bitta lotta help by MS Copilot)
 - Automatic route segmentation into multiple driving legs
 - Turn-by-turn driving directions
 - Interactive map for each leg of the journey
-- Human-readable stop locations
 - Cached route and geocoding requests for improved performance
-- Multi-page Streamlit interface
-
----
-
-# Technologies Used
-
-- Python
-- Streamlit
-- Folium
-- OpenStreetMap
-- OSRM (Open Source Routing Machine)
-- Nominatim Geocoding
-- Geopy
-- Requests
-
----
-
-# Project Structure
-
-```text
-Band Tour Planner
-│
-├── assets/
-│   └── hero.jpg
-│
-├── src/
-│   ├── 0_Home.py
-│   │
-│   └── pages/
-│       ├── 1_Trip_Planner.py
-│       └── 2_Directions.py
-│
-├── requirements.txt
-├── README.md
-└── LICENSE
-```
 
 ---
 
@@ -164,7 +129,7 @@ Planned enhancements for Version 1.1 and beyond include:
 - Multi-day tour planning
 - Arrival-time scheduling
 - Daily driving limits
-- Touring-band scheduling tools
+- Cruising speed limits (for safety, fuel efficiency or emissions control) 
 - Route timeline view
 - Additional route-management features
 
