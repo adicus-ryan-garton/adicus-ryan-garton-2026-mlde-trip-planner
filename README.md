@@ -18,6 +18,7 @@ Created by Adicus Garton (with a little bitta lotta help by MS Copilot)
 - Configurable driving break intervals
 - Automatic route segmentation into multiple driving legs
 - Turn-by-turn driving directions
+  - (This feature is meant for research and planning. It is not suitable for real-time driving instructions.)
 - Interactive map for each leg of the journey
 - Cached route and geocoding requests for improved performance
 
@@ -126,6 +127,7 @@ This improves application responsiveness and reduces unnecessary requests to thi
 
 Planned enhancements for Version 1.1 and beyond include:
 
+- Saving and exporting tour plans
 - Multi-day tour planning
 - Arrival-time scheduling
 - Daily driving limits
