@@ -137,14 +137,14 @@ if st.button("Show Route"):
     elif not destination.strip():st.error("Please enter a destination.")
 
     else:
-    st.session_state.origin_coords = get_coordinates(origin)
-    st.session_state.break_interval = break_interval
-    st.session_state.destination_coords = get_coordinates(destination)
+        st.session_state.origin_coords = get_coordinates(origin)
+        st.session_state.break_interval = break_interval
+        st.session_state.destination_coords = get_coordinates(destination)
 
-    # Clear any previous route data.
-    # We'll recalculate it before the new map is displayed.
-    st.session_state.route_data = None
-    st.session_state.show_map = True
+        # Clear any previous route data.
+        # We'll recalculate it before the new map is displayed.
+        st.session_state.route_data = None
+        st.session_state.show_map = True
 
 
 # If a route has been requested, display the map
