@@ -1,6 +1,6 @@
 # Band Tour Planner v1.0
 
-_Updated 2026.11.29_
+_Updated 2026.12.01_
 
 Band Tour Planner is designed to assist touring musicians and crews with long-distance travel planning. 
 The application calculates routes, estimates travel times, schedules recommended breaks, and provides 
