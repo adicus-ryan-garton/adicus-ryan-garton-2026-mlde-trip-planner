@@ -132,7 +132,11 @@ def get_route(origin_coords, destination_coords):
 # When the user clicks the button,
 # look up and store the coordinates
 if st.button("Show Route"):
+    # if no starting location or destination is entered:
+    if not origin.strip(): st.error("Please enter a starting location.")
+    elif not destination.strip():st.error("Please enter a destination.")
 
+    else:
     st.session_state.origin_coords = get_coordinates(origin)
     st.session_state.break_interval = break_interval
     st.session_state.destination_coords = get_coordinates(destination)
