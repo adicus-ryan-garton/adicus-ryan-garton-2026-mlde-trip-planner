@@ -153,7 +153,7 @@ Planned enhancements for Version 1.1 and beyond include:
 - Daily driving limits
 - Cruising speed limits (for safety, fuel efficiency or emissions control) 
 - Route timeline view
-- Additional route-management features
+- Exporting trip legs for use in navigation software (Google Maps, Apple Maps, etc.)
 
 ---
 
