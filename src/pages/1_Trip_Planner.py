@@ -72,7 +72,12 @@ def get_coordinates(place):
     # timeout=10 gives the server more time to respond
     # Nominatum gives coordinates for an address (or vice versa)
     geolocator = Nominatim(user_agent="trip_planner",timeout=10)
-    location = geolocator.geocode(place)
+    try:
+        location = geolocator.geocode(place)
+    except Exception as error:
+        if DEBUG_MODE:
+            raise error
+        return None
     if location:
         return (location.latitude, location.longitude)
     return None
@@ -125,8 +130,15 @@ def get_route(origin_coords, destination_coords):
         f"&steps=true"
     )
 
-    response = requests.get(url)
-    return response.json()
+    try:
+        response = requests.get(url,timeout=15)
+        response.raise_for_status()
+        return response.json()
+
+    except Exception as error:
+        if DEBUG_MODE:
+            raise
+        return None
 
 
 # When the user clicks the button,
@@ -154,12 +166,14 @@ if st.session_state.show_map:
     if origin_coords is None:
         st.error(f"Could not find '{origin}'")
     elif destination_coords is None:
-        st.error(f"Could not find '{destination}'")
-
+        st.error("Unable to find that location, or the location service is unavailable.")
     # Route display section
     else:
         # Request a road route from OSRM
         route_data = get_route(origin_coords,destination_coords)
+        if route_data is None:
+            st.error("Unable to contact route services. Please check your internet connection and try again.")
+            st.stop()
 
         # Store route data so other pages can use it
         st.session_state.route_data = route_data

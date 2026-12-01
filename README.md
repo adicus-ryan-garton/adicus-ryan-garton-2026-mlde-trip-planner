@@ -28,8 +28,9 @@ Created by Adicus Ryan Garton (with a little bitta lotta bitta help by MS Copilo
 
 # Prerequisites
 
-- Python 3.12.10 or newer (older versions may also work)
+- Python 3.12 or newer
 - Internet connection (required for route calculation and geocoding)
+- A modern web browser
 
 ---
 
@@ -128,6 +129,18 @@ The following functions are cached:
 This improves application responsiveness and reduces unnecessary requests to third-party services.
 
 ---
+
+# Tested Environments
+
+Band Tour Planner v1.0 has been tested on the following platforms:
+
+| Operating System | Python Version | Status |
+|------------------|---------------|---------|
+| Windows 11 | Python 3.12 | ✅ Working |
+| macOS Catalina (10.15) | Python 3.11 | ❌ Not working |
+| Lubuntu | Python 3.14.8 | ✅ Working |
+
+Internet access is required for route calculation and geocoding services.
 
 # Future Development
 
