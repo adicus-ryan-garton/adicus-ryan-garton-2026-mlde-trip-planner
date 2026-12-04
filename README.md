@@ -139,7 +139,7 @@ Band Tour Planner v1.0 has been tested on the following platforms:
 | Windows 11 | Python 3.12 | ✅ Working |
 | Windows 10 | Python 3.15 | ✅ Working |
 | macOS Catalina (10.15) | Python 3.11 | ❌ Not working |
-| macOS Golden Gate 27 | Python 3.12 | ✅ Working |
+| macOS Sequoia (v15) | Python 3.12 | ✅ Working |
 | Lubuntu | Python 3.14 | ✅ Working |
 | Linux Mint | Python 3.12 | ✅ Working |
 
