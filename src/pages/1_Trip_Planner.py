@@ -220,9 +220,13 @@ if st.session_state.show_map:
             road_coordinates.append([latitude, longitude])
 
         # Let's calculate the break markers
+        # empty list to store break locations
         break_markers = []
+
+        # navigation steps from OSRM route
         steps = route["legs"][0]["steps"]
 
+        # we need seconds because OSRM calculates in seconeds
         break_interval_seconds = (st.session_state.break_interval * 3600)
         next_break_time = break_interval_seconds
 

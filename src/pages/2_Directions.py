@@ -94,7 +94,7 @@ else:
 
             st.write(f"Driving time: {leg['duration_hours']:.1f} hours")
 
-            # create directions and hide them under an expander
+            # create directions and hide them under an expander bar
             with st.expander("Turn-by-turn Directions"):
 
                 steps = (
