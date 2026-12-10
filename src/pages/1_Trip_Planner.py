@@ -184,7 +184,8 @@ if st.session_state.show_map:
         # Extract the route returned by OSRM (0, because it's the "first" route, but in this case,
         # also the only route). the variable, route, also makes it easier to read later
         route = route_data["routes"][0]
-        # steps are essentially driving instructions; "legs" does not yet refer to "trip_legs"
+        # steps are essentially driving instructions; "legs" does not yet refer to "trip_legs". in other
+        # applications, OSRM could calculate directions given several waypoints (e.g. Rovaniemi - Oulu - Helsinki).
         steps = route["legs"][0]["steps"]
 
         # Route statistics
