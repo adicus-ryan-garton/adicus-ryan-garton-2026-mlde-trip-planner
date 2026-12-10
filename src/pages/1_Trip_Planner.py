@@ -206,7 +206,7 @@ if st.session_state.show_map:
         st.write(f"Break every {st.session_state.break_interval} hour(s)")
         st.write(f"Estimated driving legs: {estimated_legs}")
 
-        # Extract the route geometry
+        # Extract the route geometry. this will later be drawn on the map.
         geometry = route["geometry"]
 
         # OSRM returns [longitude, latitude]
@@ -266,7 +266,7 @@ if st.session_state.show_map:
 
 
         # * is the unpacking operator, that turns break_markers from a list inside a list
-        # individual items within the stopping_points list
+        # into individual items within the stopping_points list
         stopping_points = [origin_coords, *break_markers, destination_coords]
 
         # Create individual legs between stopping points
